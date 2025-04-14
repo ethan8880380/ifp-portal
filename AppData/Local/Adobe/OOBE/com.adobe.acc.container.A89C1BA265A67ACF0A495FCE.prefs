@@ -1,0 +1,9 @@
+<?xml version="1.0"?>
+<prefs>
+	<property key="PushDeviceID">a86715d0-5cbd-4e7c-a7ef-80293668b06e</property>
+	<property key="ARSGuid">aa1c3dba-fab1-489c-a243-133281489f6b</property>
+	<property key="CCDQuickActions_STATUS_LIGHT">false</property>
+	<property key="CCDQuickActionsTab">true</property>
+	<property key="ccd.container.firstlaunch">true</property>
+	<property key="appsPanelVisibilityAnalytics">enabled</property>
+</prefs>
